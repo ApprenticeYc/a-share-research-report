@@ -1,22 +1,22 @@
 {
   "schema": "a-share-public-status.v2",
-  "run_id": "a_share_20261114T015206_76873_2ef86c66",
+  "run_id": "a_share_20261116T033633_88627_9ef6d411",
   "state": "published_data_ready",
   "market_trade_date": "2026-11-13",
   "required_trade_date": "2026-11-13",
   "publication_freshness": {
-    "checked_at": "2026-11-14 08:01:09",
+    "checked_at": "2026-11-16 09:20:35",
     "required_trade_date": "2026-11-13",
     "sources": {
       "AkShare tool_trade_date_hist_sina": "2026-11-13",
       "东方财富交易日历": "2026-11-13"
     }
   },
-  "generated_at": "2026-11-14 03:08:30",
-  "prepared_at": "2026-11-14 08:01:09",
+  "generated_at": "2026-11-16 05:05:06",
+  "prepared_at": "2026-11-16 09:20:35",
   "data_quality": "passed_with_warnings",
   "quality_summary": {
-    "checks": 758,
+    "checks": 777,
     "errors": 0,
     "warnings": 3
   },
@@ -30,5 +30,5 @@
     "ETF截至2026-11-13累计缺口（包含当日）：价格40条、流量2条；缺失值保留为空。",
     "GDP 2026-09：东方财富1071071.2亿元，国家统计局1071071.0亿元，差额+0.2亿元；官方整数披露精度相容；小数部分及差异原因未获官方确认"
   ],
-  "quality_report_sha256": "5ef881b894563bd62db1489f1d8248749c7d3a4b7e102f1dc12f44c246cb0573"
+  "quality_report_sha256": "c743358443a3fd5a506fcd6c7d87544ca72abca9dc6c22d92b0bc9998993bf52"
 }
