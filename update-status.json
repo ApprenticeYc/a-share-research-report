@@ -1,24 +1,24 @@
 {
   "schema": "a-share-public-status.v2",
-  "run_id": "a_share_20261116T033633_88627_9ef6d411",
+  "run_id": "a_share_20261129T003054_8212_c925ae95",
   "state": "published_data_ready",
-  "market_trade_date": "2026-11-13",
-  "required_trade_date": "2026-11-13",
+  "market_trade_date": "2026-11-27",
+  "required_trade_date": "2026-11-27",
   "publication_freshness": {
-    "checked_at": "2026-11-16 09:20:35",
-    "required_trade_date": "2026-11-13",
+    "checked_at": "2026-11-29 00:35:43",
+    "required_trade_date": "2026-11-27",
     "sources": {
-      "AkShare tool_trade_date_hist_sina": "2026-11-13",
-      "东方财富交易日历": "2026-11-13"
+      "AkShare tool_trade_date_hist_sina": "2026-11-27",
+      "东方财富交易日历": "2026-11-27"
     }
   },
-  "generated_at": "2026-11-16 05:05:06",
-  "prepared_at": "2026-11-16 09:20:35",
+  "generated_at": "2026-11-29 00:32:02",
+  "prepared_at": "2026-11-29 00:35:43",
   "data_quality": "passed_with_warnings",
   "quality_summary": {
-    "checks": 777,
+    "checks": 813,
     "errors": 0,
-    "warnings": 3
+    "warnings": 4
   },
   "report_state": "degraded",
   "degradation_reasons": [
@@ -27,8 +27,9 @@
   ],
   "publication_policy": "latest_with_disclosed_gaps",
   "data_notes": [
-    "ETF截至2026-11-13累计缺口（包含当日）：价格40条、流量2条；缺失值保留为空。",
+    "ETF 2026-11-27 尚不完整：应纳入285只、价格284只、相邻份额就绪285只、可计算285只。最新完整流量日2026-11-12；最新完整价格日2026-11-12；当日全样本净申购估算暂不展示。530080自2026-11-13起官方公告停牌，2026-11-27缺有效成交价格；停牌参考报价不计价格覆盖。",
+    "ETF截至2026-11-27累计缺口（包含当日）：价格61条、流量11条；缺失值保留为空。",
     "GDP 2026-09：东方财富1071071.2亿元，国家统计局1071071.0亿元，差额+0.2亿元；官方整数披露精度相容；小数部分及差异原因未获官方确认"
   ],
-  "quality_report_sha256": "c743358443a3fd5a506fcd6c7d87544ca72abca9dc6c22d92b0bc9998993bf52"
+  "quality_report_sha256": "4f0b31d30080a302d0d345f2fc19900b121f5c9d08f0f8c8056f81840955068f"
 }
